@@ -1,0 +1,41 @@
+# Environment variables / Secrets (SANGAT PENTING)
+.env
+.env.*.local
+*.pem
+*.key
+
+# Binaries and executables (Hasil build)
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+api
+seed
+
+# Test and coverage profiles
+*.out
+*.test
+*.prof
+
+# IDEs and editors (Konfigurasi editor)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# Dependencies (Dependency local)
+vendor/
+
+# OS-specific files (File sampah OS)
+.DS_Store
+.DS_Store?
+._*
+EHthumbs.db
+Thumbs.db
